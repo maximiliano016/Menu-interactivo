@@ -1,0 +1,114 @@
+ /* estilos universales */
+ body {
+     margin: 0;
+     padding: 0;
+     font-family: Arial, sans-serif;
+     background-color: #eeeeee;
+ }
+
+ /* Cabecera */
+ .menu {
+     text-align: center;
+     padding: 20px;
+ }
+
+ /* Barra de navegacion */
+ .menu {
+     background-color: gray;
+     position: fixed;
+     top: 0;
+     left: 0;
+     width: 100%;
+     display: flex;
+     align-items: center;
+     justify-content: space-between; /* todo se alinia al final */
+
+ }
+
+ .logo {
+     font-family: Georgia, serif;
+     font-size: 20px;
+     font-weight: bold;
+     padding: 15px 25px;
+     color: black;
+     float: left;
+ }
+
+ /* Lista principal del menu */
+ .menu ul {
+     list-style: none;
+     margin: 0;
+     padding: 0;
+     display: flex;
+     justify-content: flex;
+     padding-right: 25px;
+ }
+
+ /* todas las opciones del menu en relativo */
+ .menu ul li {
+     position: relative;
+ }
+
+ /* Texto de cada opcion */
+ .menu ul li a {
+     display: block;
+     padding: 18px 25px;
+     text-decoration: none;
+     color: #222222;
+     font-family: Verdana, sans-serif;
+     font-size: 14px;
+     font-weight: bold;
+ }
+
+ /* Hover de todo el menu */
+ .menu ul li a:hover {
+     background-color: #eeeeee;
+ }
+
+ /* Submenu escondido */
+ .menu ul li ul {
+     display: none;
+     /* esconde los submenus */
+     position: absolute;
+     top: 100%;
+     left: 0;
+     background-color: #eeeeee;
+     min-width: 200px;
+     padding: 0;
+ }
+
+ /* Mostrar los submenu al pasar el mouse */
+ .menu ul li:hover ul {
+     display: block;
+ }
+
+ /* Opciones del submenu */
+ .menu ul li ul li a {
+     font-family: Tahoma, sans-serif;
+     font-size: 13px;
+     font-weight: normal;
+     color: #222222;
+ }
+
+ /* Hover del submenu cambio de color */
+ .menu ul li ul li a:hover {
+     background-color: #222222;
+     color: #eeeeee;
+ }
+
+ /* Contenido de la pagina */
+ .contenido {
+     margin-top: 100px;
+     padding: 40px;
+     text-align: center;
+ }
+
+ .contenido h2 {
+     font-family: Georgia, serif;
+     color: #222222;
+ }
+
+ .contenido p {
+     color: #222222;
+     font-size: 15px;
+ }
